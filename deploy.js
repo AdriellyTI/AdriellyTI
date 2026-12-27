@@ -74,6 +74,12 @@ async function deploy() {
       config: {
         headers: [
           {
+            glob: 'index.html',
+            headers: {
+              'Cache-Control': 'no-cache, no-store, must-revalidate'
+            }
+          },
+          {
             glob: '**',
             headers: {
               'Cache-Control': 'max-age=1800'

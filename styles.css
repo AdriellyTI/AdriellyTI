@@ -561,6 +561,11 @@ footer img {
 }
 
 @media(max-width:900px) {
+  .profile-card {
+    width: calc(100vw - 24px);
+    padding: 12px
+  }
+
   nav {
     display: none
   }
@@ -596,6 +601,11 @@ footer img {
 }
 
 @media(max-width:600px) {
+  .profile-card {
+    width: 100%;
+    padding: 12px
+  }
+
   .section {
     padding: 75px 6%
   }
@@ -616,8 +626,8 @@ footer img {
   }
 
   .hero {
-    padding-left: 6%;
-    padding-right: 6%
+    padding-left: 3%;
+    padding-right: 3%
   }
 
   h1 {
