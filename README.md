@@ -18,12 +18,12 @@
 # Olá! Eu sou AdriellyTI 👋
 
 - 👩‍💻 **Desenvolvedora de Software em formação:** Estudante de Ciência da Computação na UFAM, interessada em desenvolvimento Full Stack e Engenharia de Software.
-- 📘 **Estudando Flutter e Dart:** Explorando o desenvolvimento mobile e aprimorando minhas habilidades.
+- 📘 **Estudando Ciência da Computação:** Explorando o desenvolvimento mobile e aprimorando minhas habilidades.
 - 👯 **Colaboração em Projetos Acadêmicos:** Interessada em contribuir para projetos que combinem tecnologia, criatividade e aprendizado.
 - 💬 **Pergunte-me sobre:** Java, desenvolvimento web e projetos acadêmicos.
 - 📫 **Como entrar em contato:** [E-mail](mailto:souzadrica2006@gmail.com).
 - 😄 **Pronomes:** Ela/Dela.
-- ⚡ **Curiosidade:** Sou apaixonada por desafios de programação e gosto de transformar ideias em projetos.
+- ⚡ **Curiosidade:** Gosto de transformar ideias em projetos.
 
 ---
 
